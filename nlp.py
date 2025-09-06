@@ -11,7 +11,8 @@ from imblearn.over_sampling import RandomOverSampler, SMOTEN
 from lazypredict.Supervised import LazyClassifier
 import re
 
-data = pd.read_excel("../NLP/final_project.ods", dtype=str)
+
+data = pd.read_excel("final_project.ods", dtype=str)
 print(data.columns)
 
 def filter_location(location):
